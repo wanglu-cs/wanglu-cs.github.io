@@ -32,6 +32,7 @@ My research mainly focuses on **streaming video reasoning, with an emphasis on t
 
 # 🔥 News
 
+* *2026-12*: 🎉 [AskStream](https://arxiv.org/abs/2610.38678) has been accepted to ICLR 2027.
 * *2026-10*: 📰 We released [AskStream](https://arxiv.org/abs/2610.38678), a multi-turn benchmark for proactive information seeking under uncertainty in streaming video understanding.
 * *2026-06*: 🎉 One paper is accepted by ECCV 2026.
 * *2026-06*: 📰 We released a survey on [Agentic Environment Engineering](https://arxiv.org/pdf/2606.12191), which systematically summarizes recent progress in Environment Modeling, Synthesis, Evaluation, and Application, with nearly 600 papers reviewed.

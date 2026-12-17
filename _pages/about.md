@@ -32,7 +32,7 @@ My research mainly focuses on **streaming video reasoning, with an emphasis on t
 
 # 🔥 News
 
-* *2026-12*: 🎉 One paper has been accepted to ICLR 2027.
+* *2026-12*: 🎉 One paper is accepted to ICLR 2027.
 * *2026-06*: 🎉 One paper is accepted by ECCV 2026.
 * *2026-06*: 📰 We released a survey on [Agentic Environment Engineering](https://arxiv.org/pdf/2606.12191), which systematically summarizes recent progress in Environment Modeling, Synthesis, Evaluation, and Application, with nearly 600 papers reviewed.
 

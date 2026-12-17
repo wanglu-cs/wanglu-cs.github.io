@@ -40,13 +40,13 @@ My research mainly focuses on **streaming video reasoning, with an emphasis on t
 
 ## Selected Publications
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='https://raw.githubusercontent.com/wanglu-cs/AskStream/main/assets/overview.png' alt="AskStream overview" width="100%" loading="lazy"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='https://raw.githubusercontent.com/wanglu-cs/AskStream/main/assets/overview.png' alt="AskStream overview" width="100%" loading="lazy"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [AskStream: When and What to Ask Proactively under Uncertainty in Streaming Video Understanding](https://arxiv.org/abs/2610.38678) \\
 **Lu Wang**, Zhuoran Jin, Longxiang Wang, Junhong Chen, Yupu Hao, Yao Xu, Daojian Zeng, Yubo Chen, Kang Liu, Guang Liu, Jun Zhao
 
-[![Paper](https://img.shields.io/badge/Paper-ICLR_2027-b31b1b.svg?logo=arxiv)](https://arxiv.org/abs/2610.38678) [![Project](https://img.shields.io/badge/Project-Page-blue.svg)](https://www.askstream.top) [![Code](https://img.shields.io/badge/GitHub-Code-black.svg?logo=github)](https://github.com/wanglu-cs/AskStream) [![Dataset](https://img.shields.io/badge/%F0%9F%A4%97%20HuggingFace-Dataset-yellow.svg)](https://huggingface.co/datasets/wanglucs/AskStream)
+[![Paper](https://img.shields.io/badge/Paper-arXiv-b31b1b.svg?logo=arxiv)](https://arxiv.org/abs/2610.38678) [![Project](https://img.shields.io/badge/Project-Page-blue.svg)](https://www.askstream.top) [![Code](https://img.shields.io/badge/GitHub-Code-black.svg?logo=github)](https://github.com/wanglu-cs/AskStream) [![Dataset](https://img.shields.io/badge/%F0%9F%A4%97%20HuggingFace-Dataset-yellow.svg)](https://huggingface.co/datasets/wanglucs/AskStream)
 
 </div>
 </div>
@@ -62,12 +62,10 @@ My research mainly focuses on **streaming video reasoning, with an emphasis on t
 </div>
 </div>
 
-## 2027
-
-* [AskStream: When and What to Ask Proactively under Uncertainty in Streaming Video Understanding](https://arxiv.org/abs/2610.38678). **ICLR 2027**.<br>
-  **Lu Wang**, Zhuoran Jin, Longxiang Wang, Junhong Chen, Yupu Hao, Yao Xu, Daojian Zeng, Yubo Chen, Kang Liu, Guang Liu, Jun Zhao
-
 ## 2026
+
+* [AskStream: When and What to Ask Proactively under Uncertainty in Streaming Video Understanding](https://arxiv.org/abs/2610.38678). **arXiv 2026**.<br>
+  **Lu Wang**, Zhuoran Jin, Longxiang Wang, Junhong Chen, Yupu Hao, Yao Xu, Daojian Zeng, Yubo Chen, Kang Liu, Guang Liu, Jun Zhao
 
 * [Think While Watching: Online Streaming Segment-Level Memory for Multi-Turn Video Reasoning in Multimodal Large Language Models](https://arxiv.org/pdf/2603.11896). **ECCV 2026**.<br>
   **Lu Wang**, Zhuoran Jin, Yupu Hao, Yubo Chen, Kang Liu, Yulong Ao, Jun Zhao
